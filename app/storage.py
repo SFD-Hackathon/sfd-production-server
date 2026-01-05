@@ -115,7 +115,8 @@ class R2Storage:
                 Bucket=self.bucket_name,
                 Key=key,
                 Body=index_json,
-                ContentType="application/json"
+                ContentType="application/json",
+                ACL='public-read'
             )
         except Exception as e:
             print(f"Error writing drama index: {e}")
@@ -221,7 +222,7 @@ class R2Storage:
         drama_json = drama.model_dump_json(indent=2)
 
         self.s3_client.put_object(
-            Bucket=self.bucket_name, Key=key, Body=drama_json, ContentType="application/json"
+            Bucket=self.bucket_name, Key=key, Body=drama_json, ContentType="application/json", ACL='public-read'
         )
 
         # Update index after successful save
@@ -425,6 +426,7 @@ class R2Storage:
             Key=key,
             Body=image_data,
             ContentType="image/png",
+            ACL='public-read'
         )
 
         # Return public URL

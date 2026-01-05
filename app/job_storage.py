@@ -190,7 +190,8 @@ class JobStorage:
                     Bucket=self.bucket_name,
                     Key=key,
                     Body=json.dumps(job, indent=2),
-                    ContentType="application/json"
+                    ContentType="application/json",
+                    ACL='public-read'
                 )
             except Exception as e:
                 print(f"Error saving job to R2: {e}, falling back to local")
@@ -252,7 +253,8 @@ class JobStorage:
                     Bucket=self.bucket_name,
                     Key=key,
                     Body=json.dumps(job, indent=2),
-                    ContentType="application/json"
+                    ContentType="application/json",
+                    ACL='public-read'
                 )
             except Exception as e:
                 print(f"Error updating job in R2: {e}, falling back to local")

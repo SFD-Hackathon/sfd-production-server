@@ -355,7 +355,8 @@ class AssetLibrary:
                 Bucket=R2_BUCKET_NAME,
                 Key=project_path,
                 Body=json.dumps(default_project, indent=2),
-                ContentType='application/json'
+                ContentType='application/json',
+                ACL='public-read'
             )
 
     # ===========================
@@ -425,7 +426,8 @@ class AssetLibrary:
             Bucket=R2_BUCKET_NAME,
             Key=r2_key,
             Body=content,
-            ContentType=content_type
+            ContentType=content_type,
+            ACL='public-read'
         )
 
         # Create metadata
@@ -722,7 +724,8 @@ class AssetLibrary:
             Bucket=R2_BUCKET_NAME,
             Key=metadata_key,
             Body=json.dumps(metadata, indent=2),
-            ContentType='application/json'
+            ContentType='application/json',
+            ACL='public-read'
         )
 
         return metadata
@@ -751,7 +754,8 @@ class AssetLibrary:
             Bucket=R2_BUCKET_NAME,
             Key=metadata_key,
             Body=json.dumps(metadata, indent=2),
-            ContentType='application/json'
+            ContentType='application/json',
+            ACL='public-read'
         )
 
         return metadata

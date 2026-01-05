@@ -217,7 +217,8 @@ def stitch_episode_videos(
                     Bucket=storage.bucket_name,
                     Key=r2_key,
                     Body=f.read(),
-                    ContentType="video/mp4"
+                    ContentType="video/mp4",
+                    ACL='public-read'
                 )
 
             r2_url = f"{storage.public_url_base}/{r2_key}"

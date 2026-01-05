@@ -384,6 +384,7 @@ class AIService:
             Key=upload_key,
             Body=image_bytes,
             ContentType="image/png",
+            ACL='public-read'
         )
 
         return f"{storage.public_url_base}/{upload_key}"
@@ -710,6 +711,7 @@ Create 3-5 cinematic scenes with 2 assets each (image + video):
                             Key=upload_key,
                             Body=video_bytes,
                             ContentType="video/mp4",
+                            ACL='public-read'
                         )
                         public_url = f"{storage.public_url_base}/{upload_key}"
 
