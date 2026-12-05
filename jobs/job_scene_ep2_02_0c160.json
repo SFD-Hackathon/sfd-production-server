@@ -1,0 +1,25 @@
+{
+  "job_id": "job_scene_ep2_02_0c160",
+  "parent_job_id": "job_drama_drama_brw6at6vsqwu_659a4",
+  "drama_id": "drama_brw6at6vsqwu",
+  "asset_id": "scene_ep2_02",
+  "type": "image",
+  "status": "running",
+  "prompt": "Master Lin has an epiphany. Instead of correcting Bao's posture, she instructs him to fall on purpose. We see a montage of Bao learning to tuck his limbs in, turning his accidental trips into powerful, intentional rolls.",
+  "depends_on": [],
+  "reference_paths": [],
+  "result_path": null,
+  "r2_url": null,
+  "r2_key": null,
+  "asset_metadata": null,
+  "metadata": {
+    "node_id": "scene_ep2_scene_ep2_02",
+    "node_type": "scene",
+    "hierarchy_level": 2,
+    "episode_id": "ep2"
+  },
+  "created_at": "2025-11-20T02:44:51.944755",
+  "started_at": "2025-11-20T02:56:17.891720",
+  "completed_at": null,
+  "error": null
+}

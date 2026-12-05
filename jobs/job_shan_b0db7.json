@@ -1,0 +1,26 @@
+{
+  "job_id": "job_shan_b0db7",
+  "parent_job_id": "job_drama_drama_brw6at6vsqwu_659a4",
+  "drama_id": "drama_brw6at6vsqwu",
+  "asset_id": "shan",
+  "type": "image",
+  "status": "running",
+  "prompt": "A muscular, battle-scarred tiger warlord who believes strength is the only virtue. He seeks the scroll to increase his own power and rule the valley with an iron paw.",
+  "depends_on": [],
+  "reference_paths": [],
+  "result_path": null,
+  "r2_url": null,
+  "r2_key": null,
+  "asset_metadata": null,
+  "metadata": {
+    "node_id": "char_shan",
+    "node_type": "character",
+    "hierarchy_level": 1,
+    "name": "General Shan",
+    "gender": "male"
+  },
+  "created_at": "2025-11-20T02:44:51.941153",
+  "started_at": "2025-11-20T02:56:17.892741",
+  "completed_at": null,
+  "error": null
+}

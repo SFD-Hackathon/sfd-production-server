@@ -1,0 +1,31 @@
+{
+  "job_id": "job_asset_ep3_01_vid_9ec84",
+  "parent_job_id": "job_drama_drama_brw6at6vsqwu_659a4",
+  "drama_id": "drama_brw6at6vsqwu",
+  "asset_id": "asset_ep3_01_vid",
+  "type": "video",
+  "status": "running",
+  "prompt": "Shan swipes his claws with immense power, knocking Master Lin aside into a pile of debris. The camera zooms in rapidly on Bao's face, transitioning from fear to a moment of reluctant determination.",
+  "depends_on": [],
+  "reference_paths": [],
+  "result_path": null,
+  "r2_url": null,
+  "r2_key": null,
+  "asset_metadata": null,
+  "metadata": {
+    "node_id": "scene_asset_ep3_scene_ep3_01_asset_ep3_01_vid",
+    "node_type": "scene_asset",
+    "hierarchy_level": 3,
+    "episode_id": "ep3",
+    "scene_id": "scene_ep3_01",
+    "asset_kind": "video",
+    "duration": 10,
+    "depends_on": [
+      "asset_ep3_01_img"
+    ]
+  },
+  "created_at": "2025-11-20T02:44:51.951879",
+  "started_at": "2025-11-20T02:44:51.961049",
+  "completed_at": null,
+  "error": null
+}

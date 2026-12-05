@@ -1,0 +1,25 @@
+{
+  "job_id": "job_ep1_9b54e",
+  "parent_job_id": "job_drama_drama_brw6at6vsqwu_659a4",
+  "drama_id": "drama_brw6at6vsqwu",
+  "asset_id": "ep1",
+  "type": "episode",
+  "status": "completed",
+  "prompt": "In the serene Whispering Bamboo Valley, Bao, a notoriously clumsy panda, inadvertently stumbles into destiny. While chasing a butterfly, he falls into a forgotten ravine and crashes through the roof of an ancient, buried shrine, unearthing the legendary Scroll of the Iron Leaf. This event releases a beacon of chi energy that alerts the wise guardian Master Lin, but also the scouts of the ruthless General Shan. Bao is told of his prophecy but immediately casts doubt on his abilities when his first attempt at a 'heroic pose' results in the destruction of a neighbor's vegetable cart.",
+  "depends_on": [],
+  "reference_paths": [],
+  "result_path": null,
+  "r2_url": null,
+  "r2_key": null,
+  "asset_metadata": null,
+  "metadata": {
+    "node_id": "ep_ep1",
+    "node_type": "episode",
+    "hierarchy_level": 1,
+    "title": "The Clumsy Discovery"
+  },
+  "created_at": "2025-11-20T02:44:51.941544",
+  "started_at": "2025-11-20T02:58:20.260219",
+  "completed_at": "2025-11-20T02:58:20.273238",
+  "error": null
+}

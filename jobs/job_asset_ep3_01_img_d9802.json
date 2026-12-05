@@ -1,0 +1,51 @@
+{
+  "job_id": "job_asset_ep3_01_img_d9802",
+  "parent_job_id": "job_drama_drama_brw6at6vsqwu_ddf58",
+  "drama_id": "drama_brw6at6vsqwu",
+  "asset_id": "asset_ep3_01_img",
+  "type": "image",
+  "status": "completed",
+  "prompt": "Cinematic low angle shot, ominous atmosphere. General Shan, a massive tiger warlord in dark iron armor, towers over a fallen Master Lin (crane). In the background, Bao the panda stands wide-eyed and trembling, clutching a bamboo staff poorly. Dark storm clouds gather overhead.",
+  "depends_on": [],
+  "reference_paths": [],
+  "result_path": "./outputs/drama_brw6at6vsqwu/scenes/asset_ep3_01_img.png",
+  "r2_url": "https://pub-82a9c3c68d1a421f8e31796087e04132.r2.dev/10000/drama_brw6at6vsqwu/images/3a60b98f-ec5b-46b1-8f74-4f883713b4e4.png",
+  "r2_key": "10000/drama_brw6at6vsqwu/images/3a60b98f-ec5b-46b1-8f74-4f883713b4e4.png",
+  "asset_metadata": {
+    "asset_id": "3a60b98f-ec5b-46b1-8f74-4f883713b4e4",
+    "user_id": "10000",
+    "project_name": "drama_brw6at6vsqwu",
+    "asset_type": "image",
+    "tag": "storyboard",
+    "filename": "asset_ep3_01_img.png",
+    "created_at": "2025-11-20T03:26:34.437661Z",
+    "updated_at": "2025-11-20T03:26:34.437668Z",
+    "file_size": 1750679,
+    "r2_key": "10000/drama_brw6at6vsqwu/images/3a60b98f-ec5b-46b1-8f74-4f883713b4e4.png",
+    "public_url": "https://pub-82a9c3c68d1a421f8e31796087e04132.r2.dev/10000/drama_brw6at6vsqwu/images/3a60b98f-ec5b-46b1-8f74-4f883713b4e4.png",
+    "content_type": "image/png",
+    "drama_id": "drama_brw6at6vsqwu",
+    "source": "ai_generation",
+    "scene_id": "scene_ep3_01",
+    "episode_id": "ep3",
+    "type": "scene_storyboard"
+  },
+  "metadata": {
+    "node_id": "scene_asset_ep3_scene_ep3_01_asset_ep3_01_img",
+    "node_type": "scene_asset",
+    "hierarchy_level": 3,
+    "episode_id": "ep3",
+    "scene_id": "scene_ep3_01",
+    "asset_kind": "image",
+    "duration": null,
+    "depends_on": [
+      "shan",
+      "master_crane",
+      "bao"
+    ]
+  },
+  "created_at": "2025-11-20T03:20:26.361752",
+  "started_at": "2025-11-20T03:26:18.142936",
+  "completed_at": "2025-11-20T03:26:34.720716",
+  "error": null
+}

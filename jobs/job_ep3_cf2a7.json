@@ -1,0 +1,25 @@
+{
+  "job_id": "job_ep3_cf2a7",
+  "parent_job_id": "job_drama_drama_brw6at6vsqwu_659a4",
+  "drama_id": "drama_brw6at6vsqwu",
+  "asset_id": "ep3",
+  "type": "episode",
+  "status": "running",
+  "prompt": "The climactic showdown where Bao must defend the valley against General Shan using his unique, unorthodox fighting style after Master Lin falls in battle.",
+  "depends_on": [],
+  "reference_paths": [],
+  "result_path": null,
+  "r2_url": null,
+  "r2_key": null,
+  "asset_metadata": null,
+  "metadata": {
+    "node_id": "ep_ep3",
+    "node_type": "episode",
+    "hierarchy_level": 1,
+    "title": "The Belly of the Beast"
+  },
+  "created_at": "2025-11-20T02:44:51.941918",
+  "started_at": "2025-11-20T02:58:20.260443",
+  "completed_at": null,
+  "error": null
+}

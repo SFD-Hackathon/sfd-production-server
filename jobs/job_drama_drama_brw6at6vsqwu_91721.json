@@ -1,0 +1,22 @@
+{
+  "job_id": "job_drama_drama_brw6at6vsqwu_91721",
+  "job_type": "drama",
+  "drama_id": "drama_brw6at6vsqwu",
+  "title": "The Bamboo Warrior",
+  "user_id": "10000",
+  "project_name": "drama_brw6at6vsqwu",
+  "status": "pending",
+  "child_jobs": [],
+  "total_jobs": 0,
+  "completed_jobs": 0,
+  "failed_jobs": 0,
+  "running_jobs": 0,
+  "pending_jobs": 0,
+  "r2_url": null,
+  "r2_key": null,
+  "metadata": {},
+  "created_at": "2025-11-20T04:59:09.413267",
+  "started_at": null,
+  "completed_at": null,
+  "error": null
+}

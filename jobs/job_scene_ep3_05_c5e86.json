@@ -1,0 +1,43 @@
+{
+  "job_id": "job_scene_ep3_05_c5e86",
+  "parent_job_id": "job_drama_drama_brw6at6vsqwu_659a4",
+  "drama_id": "drama_brw6at6vsqwu",
+  "asset_id": "scene_ep3_05",
+  "type": "image",
+  "status": "completed",
+  "prompt": "The aftermath. The valley is safe. Mei rushes in to celebrate, and Master Lin acknowledges Bao's mastery.",
+  "depends_on": [],
+  "reference_paths": [],
+  "result_path": "./outputs/drama_brw6at6vsqwu/scenes/scene_ep3_05.png",
+  "r2_url": "https://pub-82a9c3c68d1a421f8e31796087e04132.r2.dev/10000/drama_brw6at6vsqwu/images/4b63f486-cd49-4943-b365-7312bbd5cee4.png",
+  "r2_key": "10000/drama_brw6at6vsqwu/images/4b63f486-cd49-4943-b365-7312bbd5cee4.png",
+  "asset_metadata": {
+    "asset_id": "4b63f486-cd49-4943-b365-7312bbd5cee4",
+    "user_id": "10000",
+    "project_name": "drama_brw6at6vsqwu",
+    "asset_type": "image",
+    "tag": "storyboard",
+    "filename": "scene_ep3_05.png",
+    "created_at": "2025-11-20T02:58:19.975657Z",
+    "updated_at": "2025-11-20T02:58:19.975667Z",
+    "file_size": 1693855,
+    "r2_key": "10000/drama_brw6at6vsqwu/images/4b63f486-cd49-4943-b365-7312bbd5cee4.png",
+    "public_url": "https://pub-82a9c3c68d1a421f8e31796087e04132.r2.dev/10000/drama_brw6at6vsqwu/images/4b63f486-cd49-4943-b365-7312bbd5cee4.png",
+    "content_type": "image/png",
+    "drama_id": "drama_brw6at6vsqwu",
+    "source": "ai_generation",
+    "scene_id": "scene_ep3_05",
+    "episode_id": "ep3",
+    "type": "scene_storyboard"
+  },
+  "metadata": {
+    "node_id": "scene_ep3_scene_ep3_05",
+    "node_type": "scene",
+    "hierarchy_level": 2,
+    "episode_id": "ep3"
+  },
+  "created_at": "2025-11-20T02:44:51.946700",
+  "started_at": "2025-11-20T02:56:17.893014",
+  "completed_at": "2025-11-20T02:58:20.253320",
+  "error": null
+}

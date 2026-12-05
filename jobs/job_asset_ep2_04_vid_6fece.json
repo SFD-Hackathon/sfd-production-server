@@ -1,0 +1,31 @@
+{
+  "job_id": "job_asset_ep2_04_vid_6fece",
+  "parent_job_id": "job_drama_drama_brw6at6vsqwu_ddf58",
+  "drama_id": "drama_brw6at6vsqwu",
+  "asset_id": "asset_ep2_04_vid",
+  "type": "video",
+  "status": "running",
+  "prompt": "Shan swipes his weapon effortlessly, knocking Mei's staff from her hands. She tumbles backward but lands on her feet, hissing. Shan points his blade directly at the camera.",
+  "depends_on": [],
+  "reference_paths": [],
+  "result_path": null,
+  "r2_url": null,
+  "r2_key": null,
+  "asset_metadata": null,
+  "metadata": {
+    "node_id": "scene_asset_ep2_scene_ep2_04_asset_ep2_04_vid",
+    "node_type": "scene_asset",
+    "hierarchy_level": 3,
+    "episode_id": "ep2",
+    "scene_id": "scene_ep2_04",
+    "asset_kind": "video",
+    "duration": 10,
+    "depends_on": [
+      "asset_ep2_04_img"
+    ]
+  },
+  "created_at": "2025-11-20T03:20:26.361580",
+  "started_at": "2025-11-20T03:20:26.366355",
+  "completed_at": null,
+  "error": null
+}

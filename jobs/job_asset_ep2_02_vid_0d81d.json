@@ -1,0 +1,31 @@
+{
+  "job_id": "job_asset_ep2_02_vid_0d81d",
+  "parent_job_id": "job_drama_drama_brw6at6vsqwu_ddf58",
+  "drama_id": "drama_brw6at6vsqwu",
+  "asset_id": "asset_ep2_02_vid",
+  "type": "video",
+  "status": "running",
+  "prompt": "Bao tucks into a ball and rolls rapidly across the training courtyard, smashing through a stack of wooden boards with surprising force, then uncurling dizzy but triumphant. Master Lin nods approvingly.",
+  "depends_on": [],
+  "reference_paths": [],
+  "result_path": null,
+  "r2_url": null,
+  "r2_key": null,
+  "asset_metadata": null,
+  "metadata": {
+    "node_id": "scene_asset_ep2_scene_ep2_02_asset_ep2_02_vid",
+    "node_type": "scene_asset",
+    "hierarchy_level": 3,
+    "episode_id": "ep2",
+    "scene_id": "scene_ep2_02",
+    "asset_kind": "video",
+    "duration": 10,
+    "depends_on": [
+      "asset_ep2_02_img"
+    ]
+  },
+  "created_at": "2025-11-20T03:20:26.360890",
+  "started_at": "2025-11-20T03:20:26.365923",
+  "completed_at": null,
+  "error": null
+}

@@ -1,0 +1,51 @@
+{
+  "job_id": "job_asset_ep1_04_img_db8ec",
+  "parent_job_id": "job_drama_drama_brw6at6vsqwu_659a4",
+  "drama_id": "drama_brw6at6vsqwu",
+  "asset_id": "asset_ep1_04_img",
+  "type": "image",
+  "status": "completed",
+  "prompt": "A chaotic village market scene. Bao is tangled in the wreckage of a wooden cart, surrounded by flying green cabbages. Mei, a red panda, stands in the foreground with a paw over her face in embarrassment. Master Lin observes calmly. Bright daylight, colorful village, comedic composition.",
+  "depends_on": [],
+  "reference_paths": [],
+  "result_path": "./outputs/drama_brw6at6vsqwu/scenes/asset_ep1_04_img.png",
+  "r2_url": "https://pub-82a9c3c68d1a421f8e31796087e04132.r2.dev/10000/drama_brw6at6vsqwu/images/89a02f6c-a25e-4dfd-9fbc-c6ee8d9f7d7d.png",
+  "r2_key": "10000/drama_brw6at6vsqwu/images/89a02f6c-a25e-4dfd-9fbc-c6ee8d9f7d7d.png",
+  "asset_metadata": {
+    "asset_id": "89a02f6c-a25e-4dfd-9fbc-c6ee8d9f7d7d",
+    "user_id": "10000",
+    "project_name": "drama_brw6at6vsqwu",
+    "asset_type": "image",
+    "tag": "storyboard",
+    "filename": "asset_ep1_04_img.png",
+    "created_at": "2025-11-20T02:56:17.606472Z",
+    "updated_at": "2025-11-20T02:56:17.606476Z",
+    "file_size": 1973167,
+    "r2_key": "10000/drama_brw6at6vsqwu/images/89a02f6c-a25e-4dfd-9fbc-c6ee8d9f7d7d.png",
+    "public_url": "https://pub-82a9c3c68d1a421f8e31796087e04132.r2.dev/10000/drama_brw6at6vsqwu/images/89a02f6c-a25e-4dfd-9fbc-c6ee8d9f7d7d.png",
+    "content_type": "image/png",
+    "drama_id": "drama_brw6at6vsqwu",
+    "source": "ai_generation",
+    "scene_id": "scene_ep1_04",
+    "episode_id": "ep1",
+    "type": "scene_storyboard"
+  },
+  "metadata": {
+    "node_id": "scene_asset_ep1_scene_ep1_04_asset_ep1_04_img",
+    "node_type": "scene_asset",
+    "hierarchy_level": 3,
+    "episode_id": "ep1",
+    "scene_id": "scene_ep1_04",
+    "asset_kind": "image",
+    "duration": null,
+    "depends_on": [
+      "bao",
+      "mei",
+      "master_crane"
+    ]
+  },
+  "created_at": "2025-11-20T02:44:51.948837",
+  "started_at": "2025-11-20T02:55:02.719769",
+  "completed_at": "2025-11-20T02:56:17.889532",
+  "error": null
+}

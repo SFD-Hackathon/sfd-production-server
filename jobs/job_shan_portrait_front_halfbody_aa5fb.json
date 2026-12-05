@@ -1,0 +1,27 @@
+{
+  "job_id": "job_shan_portrait_front_halfbody_aa5fb",
+  "parent_job_id": "job_drama_drama_brw6at6vsqwu_9cff7",
+  "drama_id": "drama_brw6at6vsqwu",
+  "asset_id": "shan_portrait_front_halfbody",
+  "type": "image",
+  "status": "running",
+  "prompt": "A muscular, battle-scarred tiger warlord who believes strength is the only virtue. He seeks the scroll to increase his own power and rule the valley with an iron paw.. Gender: male. Show from waist up, facing forward, clear facial features, expressive eyes.",
+  "depends_on": [],
+  "reference_paths": [],
+  "result_path": null,
+  "r2_url": null,
+  "r2_key": null,
+  "asset_metadata": null,
+  "metadata": {
+    "node_id": "char_asset_shan_shan_portrait_front_halfbody",
+    "node_type": "character_asset",
+    "hierarchy_level": 2,
+    "character_id": "shan",
+    "asset_kind": "image",
+    "depends_on": []
+  },
+  "created_at": "2025-11-20T02:34:37.536069",
+  "started_at": "2025-11-20T02:34:37.537282",
+  "completed_at": null,
+  "error": null
+}

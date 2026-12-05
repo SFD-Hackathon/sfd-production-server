@@ -1,0 +1,26 @@
+{
+  "job_id": "job_mei_f78f5",
+  "parent_job_id": "job_drama_drama_brw6at6vsqwu_ddf58",
+  "drama_id": "drama_brw6at6vsqwu",
+  "asset_id": "mei",
+  "type": "image",
+  "status": "running",
+  "prompt": "A quick-witted red panda and Bao's best friend. She is pragmatic and skeptical but fiercely loyal, often translating Master Lin's riddles for Bao.",
+  "depends_on": [],
+  "reference_paths": [],
+  "result_path": null,
+  "r2_url": null,
+  "r2_key": null,
+  "asset_metadata": null,
+  "metadata": {
+    "node_id": "char_mei",
+    "node_type": "character",
+    "hierarchy_level": 1,
+    "name": "Mei",
+    "gender": "female"
+  },
+  "created_at": "2025-11-20T03:20:26.354630",
+  "started_at": "2025-11-20T03:26:34.735167",
+  "completed_at": null,
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "job_id": "job_ep1_32dd3",
+  "parent_job_id": "job_drama_drama_brw6at6vsqwu_9cff7",
+  "drama_id": "drama_brw6at6vsqwu",
+  "asset_id": "ep1",
+  "type": "episode",
+  "status": "completed",
+  "prompt": "Bao, while trying to chase a butterfly, tumbles down a ravine and crashes into a hidden shrine, revealing the legendary Scroll of the Iron Leaf. Master Lin discovers him and reveals the prophecy. Meanwhile, General Shan's scouts spot the energy release from the scroll, signaling the warlord that his prize has been found. Bao tries to train but only succeeds in destroying a vegetable cart.",
+  "depends_on": [],
+  "reference_paths": [],
+  "result_path": null,
+  "r2_url": null,
+  "r2_key": null,
+  "asset_metadata": null,
+  "metadata": {
+    "node_id": "ep_ep1",
+    "node_type": "episode",
+    "hierarchy_level": 1,
+    "title": "The Clumsy Discovery"
+  },
+  "created_at": "2025-11-20T02:34:37.535498",
+  "started_at": "2025-11-20T02:34:37.536550",
+  "completed_at": "2025-11-20T02:34:37.544853",
+  "error": null
+}

@@ -1,0 +1,31 @@
+{
+  "job_id": "job_asset_ep3_04_vid_f10f6",
+  "parent_job_id": "job_drama_drama_brw6at6vsqwu_659a4",
+  "drama_id": "drama_brw6at6vsqwu",
+  "asset_id": "asset_ep3_04_vid",
+  "type": "video",
+  "status": "running",
+  "prompt": "Slow motion. Bao falls from above, belly first. He hits Shan with a 'boing' sound effect visualization. Shan is launched backward in a high arc, flailing, and splashes dramatically into the fast-moving river, getting washed away.",
+  "depends_on": [],
+  "reference_paths": [],
+  "result_path": null,
+  "r2_url": null,
+  "r2_key": null,
+  "asset_metadata": null,
+  "metadata": {
+    "node_id": "scene_asset_ep3_scene_ep3_04_asset_ep3_04_vid",
+    "node_type": "scene_asset",
+    "hierarchy_level": 3,
+    "episode_id": "ep3",
+    "scene_id": "scene_ep3_04",
+    "asset_kind": "video",
+    "duration": 15,
+    "depends_on": [
+      "asset_ep3_04_img"
+    ]
+  },
+  "created_at": "2025-11-20T02:44:51.953378",
+  "started_at": "2025-11-20T02:44:51.962869",
+  "completed_at": null,
+  "error": null
+}

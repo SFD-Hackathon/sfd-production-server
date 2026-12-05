@@ -1,0 +1,50 @@
+{
+  "job_id": "job_asset_ep1_03_vid_18b7a",
+  "parent_job_id": "job_drama_drama_brw6at6vsqwu_ddf58",
+  "drama_id": "drama_brw6at6vsqwu",
+  "asset_id": "asset_ep1_03_vid",
+  "type": "video",
+  "status": "completed",
+  "prompt": "General Shan narrowing his eyes, rain falling heavily, lightning strikes illuminating his fierce expression, he turns to his scouts and roars a silent command.",
+  "depends_on": [],
+  "reference_paths": [],
+  "result_path": "./outputs/drama_brw6at6vsqwu/asset_ep1_03_vid.mp4",
+  "r2_url": "https://pub-82a9c3c68d1a421f8e31796087e04132.r2.dev/10000/drama_brw6at6vsqwu/videos/4dbb01f8-5df1-4f26-8eaa-68c21524674c.mp4",
+  "r2_key": "10000/drama_brw6at6vsqwu/videos/4dbb01f8-5df1-4f26-8eaa-68c21524674c.mp4",
+  "asset_metadata": {
+    "asset_id": "4dbb01f8-5df1-4f26-8eaa-68c21524674c",
+    "user_id": "10000",
+    "project_name": "drama_brw6at6vsqwu",
+    "asset_type": "video",
+    "tag": "clip",
+    "filename": "asset_ep1_03_vid.mp4",
+    "created_at": "2025-11-20T03:23:29.856266Z",
+    "updated_at": "2025-11-20T03:23:29.856283Z",
+    "file_size": 3973520,
+    "r2_key": "10000/drama_brw6at6vsqwu/videos/4dbb01f8-5df1-4f26-8eaa-68c21524674c.mp4",
+    "public_url": "https://pub-82a9c3c68d1a421f8e31796087e04132.r2.dev/10000/drama_brw6at6vsqwu/videos/4dbb01f8-5df1-4f26-8eaa-68c21524674c.mp4",
+    "content_type": "video/mp4",
+    "drama_id": "drama_brw6at6vsqwu",
+    "source": "ai_generation",
+    "scene_id": "scene_ep1_03",
+    "episode_id": "ep1",
+    "type": "scene_video_clip",
+    "duration": 10
+  },
+  "metadata": {
+    "node_id": "scene_asset_ep1_scene_ep1_03_asset_ep1_03_vid",
+    "node_type": "scene_asset",
+    "hierarchy_level": 3,
+    "episode_id": "ep1",
+    "scene_id": "scene_ep1_03",
+    "asset_kind": "video",
+    "duration": 10,
+    "depends_on": [
+      "asset_ep1_03_img"
+    ]
+  },
+  "created_at": "2025-11-20T03:20:26.359760",
+  "started_at": "2025-11-20T03:20:26.365202",
+  "completed_at": "2025-11-20T03:23:30.199030",
+  "error": null
+}

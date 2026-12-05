@@ -1,0 +1,31 @@
+{
+  "job_id": "job_asset_ep3_03_vid_4550d",
+  "parent_job_id": "job_drama_drama_brw6at6vsqwu_ddf58",
+  "drama_id": "drama_brw6at6vsqwu",
+  "asset_id": "asset_ep3_03_vid",
+  "type": "video",
+  "status": "running",
+  "prompt": "Tracking shot following Bao as he rolls up a tree trunk, launches himself backward, and bonks Shan on the top of the head before bouncing away. Shan roars in frustration, unable to hit the moving target.",
+  "depends_on": [],
+  "reference_paths": [],
+  "result_path": null,
+  "r2_url": null,
+  "r2_key": null,
+  "asset_metadata": null,
+  "metadata": {
+    "node_id": "scene_asset_ep3_scene_ep3_03_asset_ep3_03_vid",
+    "node_type": "scene_asset",
+    "hierarchy_level": 3,
+    "episode_id": "ep3",
+    "scene_id": "scene_ep3_03",
+    "asset_kind": "video",
+    "duration": 15,
+    "depends_on": [
+      "asset_ep3_03_img"
+    ]
+  },
+  "created_at": "2025-11-20T03:20:26.362651",
+  "started_at": "2025-11-20T03:20:26.367568",
+  "completed_at": null,
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "job_id": "job_ep2_d3c65",
+  "parent_job_id": "job_drama_drama_brw6at6vsqwu_ddf58",
+  "drama_id": "drama_brw6at6vsqwu",
+  "asset_id": "ep2",
+  "type": "episode",
+  "status": "running",
+  "prompt": "Under the watchful eye of Master Lin, Bao's traditional training is a disaster until the wise crane realizes Bao's clumsiness is actually a mastery of momentum. As they develop a new 'rolling' fighting style, General Shan arrives at the village gates, effortlessly dismantling the defenses and demanding the Scroll of the Iron Leaf.",
+  "depends_on": [],
+  "reference_paths": [],
+  "result_path": null,
+  "r2_url": null,
+  "r2_key": null,
+  "asset_metadata": null,
+  "metadata": {
+    "node_id": "ep_ep2",
+    "node_type": "episode",
+    "hierarchy_level": 1,
+    "title": "Embracing the Roll"
+  },
+  "created_at": "2025-11-20T03:20:26.355007",
+  "started_at": "2025-11-20T03:28:49.271792",
+  "completed_at": null,
+  "error": null
+}

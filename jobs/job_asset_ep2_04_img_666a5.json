@@ -1,0 +1,50 @@
+{
+  "job_id": "job_asset_ep2_04_img_666a5",
+  "parent_job_id": "job_drama_drama_brw6at6vsqwu_659a4",
+  "drama_id": "drama_brw6at6vsqwu",
+  "asset_id": "asset_ep2_04_img",
+  "type": "image",
+  "status": "completed",
+  "prompt": "Over-the-shoulder shot from Shan's perspective. Mei, the red panda, stands bravely but small in the foreground, holding a small bamboo staff. In the background, terrified villagers peek from behind huts. Shan's massive shadow engulfs Mei.",
+  "depends_on": [],
+  "reference_paths": [],
+  "result_path": "./outputs/drama_brw6at6vsqwu/scenes/asset_ep2_04_img.png",
+  "r2_url": "https://pub-82a9c3c68d1a421f8e31796087e04132.r2.dev/10000/drama_brw6at6vsqwu/images/10cfb55a-7cdb-46fd-96bb-b948d34ab053.png",
+  "r2_key": "10000/drama_brw6at6vsqwu/images/10cfb55a-7cdb-46fd-96bb-b948d34ab053.png",
+  "asset_metadata": {
+    "asset_id": "10cfb55a-7cdb-46fd-96bb-b948d34ab053",
+    "user_id": "10000",
+    "project_name": "drama_brw6at6vsqwu",
+    "asset_type": "image",
+    "tag": "storyboard",
+    "filename": "asset_ep2_04_img.png",
+    "created_at": "2025-11-20T02:55:12.429444Z",
+    "updated_at": "2025-11-20T02:55:12.429449Z",
+    "file_size": 1363249,
+    "r2_key": "10000/drama_brw6at6vsqwu/images/10cfb55a-7cdb-46fd-96bb-b948d34ab053.png",
+    "public_url": "https://pub-82a9c3c68d1a421f8e31796087e04132.r2.dev/10000/drama_brw6at6vsqwu/images/10cfb55a-7cdb-46fd-96bb-b948d34ab053.png",
+    "content_type": "image/png",
+    "drama_id": "drama_brw6at6vsqwu",
+    "source": "ai_generation",
+    "scene_id": "scene_ep2_04",
+    "episode_id": "ep2",
+    "type": "scene_storyboard"
+  },
+  "metadata": {
+    "node_id": "scene_asset_ep2_scene_ep2_04_asset_ep2_04_img",
+    "node_type": "scene_asset",
+    "hierarchy_level": 3,
+    "episode_id": "ep2",
+    "scene_id": "scene_ep2_04",
+    "asset_kind": "image",
+    "duration": null,
+    "depends_on": [
+      "mei",
+      "shan"
+    ]
+  },
+  "created_at": "2025-11-20T02:44:51.951072",
+  "started_at": "2025-11-20T02:55:02.720228",
+  "completed_at": "2025-11-20T02:55:12.710455",
+  "error": null
+}

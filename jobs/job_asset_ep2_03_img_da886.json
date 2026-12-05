@@ -1,0 +1,49 @@
+{
+  "job_id": "job_asset_ep2_03_img_da886",
+  "parent_job_id": "job_drama_drama_brw6at6vsqwu_ddf58",
+  "drama_id": "drama_brw6at6vsqwu",
+  "asset_id": "asset_ep2_03_img",
+  "type": "image",
+  "status": "completed",
+  "prompt": "Low angle, dramatic shot looking up at General Shan. He is silhouetted against the bright light of the broken village gates, debris floating in the air. His orange and black fur is scarred, and his eyes are glowing yellow with malice. He holds a heavy guan dao weapon.",
+  "depends_on": [],
+  "reference_paths": [],
+  "result_path": "./outputs/drama_brw6at6vsqwu/scenes/asset_ep2_03_img.png",
+  "r2_url": "https://pub-82a9c3c68d1a421f8e31796087e04132.r2.dev/10000/drama_brw6at6vsqwu/images/59fdc537-f2c1-4485-96b4-60d71a579cbd.png",
+  "r2_key": "10000/drama_brw6at6vsqwu/images/59fdc537-f2c1-4485-96b4-60d71a579cbd.png",
+  "asset_metadata": {
+    "asset_id": "59fdc537-f2c1-4485-96b4-60d71a579cbd",
+    "user_id": "10000",
+    "project_name": "drama_brw6at6vsqwu",
+    "asset_type": "image",
+    "tag": "storyboard",
+    "filename": "asset_ep2_03_img.png",
+    "created_at": "2025-11-20T03:26:30.314307Z",
+    "updated_at": "2025-11-20T03:26:30.314310Z",
+    "file_size": 1786339,
+    "r2_key": "10000/drama_brw6at6vsqwu/images/59fdc537-f2c1-4485-96b4-60d71a579cbd.png",
+    "public_url": "https://pub-82a9c3c68d1a421f8e31796087e04132.r2.dev/10000/drama_brw6at6vsqwu/images/59fdc537-f2c1-4485-96b4-60d71a579cbd.png",
+    "content_type": "image/png",
+    "drama_id": "drama_brw6at6vsqwu",
+    "source": "ai_generation",
+    "scene_id": "scene_ep2_03",
+    "episode_id": "ep2",
+    "type": "scene_storyboard"
+  },
+  "metadata": {
+    "node_id": "scene_asset_ep2_scene_ep2_03_asset_ep2_03_img",
+    "node_type": "scene_asset",
+    "hierarchy_level": 3,
+    "episode_id": "ep2",
+    "scene_id": "scene_ep2_03",
+    "asset_kind": "image",
+    "duration": null,
+    "depends_on": [
+      "shan"
+    ]
+  },
+  "created_at": "2025-11-20T03:20:26.361071",
+  "started_at": "2025-11-20T03:26:18.142496",
+  "completed_at": "2025-11-20T03:26:30.719247",
+  "error": null
+}

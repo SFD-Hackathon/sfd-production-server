@@ -1,0 +1,43 @@
+{
+  "job_id": "job_scene_ep2_01_08fb0",
+  "parent_job_id": "job_drama_drama_brw6at6vsqwu_659a4",
+  "drama_id": "drama_brw6at6vsqwu",
+  "asset_id": "scene_ep2_01",
+  "type": "image",
+  "status": "completed",
+  "prompt": "The training grounds at dawn. Bao is trying to hold a traditional pose but is wobbling dangerously. Master Lin watches stoically. Bao eventually topples over, not with grace, but with a chaotic spin that knocks over several weapon racks.",
+  "depends_on": [],
+  "reference_paths": [],
+  "result_path": "./outputs/drama_brw6at6vsqwu/scenes/scene_ep2_01.png",
+  "r2_url": "https://pub-82a9c3c68d1a421f8e31796087e04132.r2.dev/10000/drama_brw6at6vsqwu/images/a232399a-9114-409e-9c26-f081dc7f3b82.png",
+  "r2_key": "10000/drama_brw6at6vsqwu/images/a232399a-9114-409e-9c26-f081dc7f3b82.png",
+  "asset_metadata": {
+    "asset_id": "a232399a-9114-409e-9c26-f081dc7f3b82",
+    "user_id": "10000",
+    "project_name": "drama_brw6at6vsqwu",
+    "asset_type": "image",
+    "tag": "storyboard",
+    "filename": "scene_ep2_01.png",
+    "created_at": "2025-11-20T02:56:29.006944Z",
+    "updated_at": "2025-11-20T02:56:29.006958Z",
+    "file_size": 1525980,
+    "r2_key": "10000/drama_brw6at6vsqwu/images/a232399a-9114-409e-9c26-f081dc7f3b82.png",
+    "public_url": "https://pub-82a9c3c68d1a421f8e31796087e04132.r2.dev/10000/drama_brw6at6vsqwu/images/a232399a-9114-409e-9c26-f081dc7f3b82.png",
+    "content_type": "image/png",
+    "drama_id": "drama_brw6at6vsqwu",
+    "source": "ai_generation",
+    "scene_id": "scene_ep2_01",
+    "episode_id": "ep2",
+    "type": "scene_storyboard"
+  },
+  "metadata": {
+    "node_id": "scene_ep2_scene_ep2_01",
+    "node_type": "scene",
+    "hierarchy_level": 2,
+    "episode_id": "ep2"
+  },
+  "created_at": "2025-11-20T02:44:51.944482",
+  "started_at": "2025-11-20T02:56:17.891615",
+  "completed_at": "2025-11-20T02:56:29.294951",
+  "error": null
+}

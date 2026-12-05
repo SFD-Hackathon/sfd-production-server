@@ -1,0 +1,25 @@
+{
+  "job_id": "job_scene_ep2_04_0f038",
+  "parent_job_id": "job_drama_drama_brw6at6vsqwu_659a4",
+  "drama_id": "drama_brw6at6vsqwu",
+  "asset_id": "scene_ep2_04",
+  "type": "image",
+  "status": "running",
+  "prompt": "Mei tries to organize a defense with the village guards, but Shan is too fast. He disarms two guards with a single swipe. He stops in the town square and shouts for the Scroll.",
+  "depends_on": [],
+  "reference_paths": [],
+  "result_path": null,
+  "r2_url": null,
+  "r2_key": null,
+  "asset_metadata": null,
+  "metadata": {
+    "node_id": "scene_ep2_scene_ep2_04",
+    "node_type": "scene",
+    "hierarchy_level": 2,
+    "episode_id": "ep2"
+  },
+  "created_at": "2025-11-20T02:44:51.945312",
+  "started_at": "2025-11-20T02:56:17.891828",
+  "completed_at": null,
+  "error": null
+}

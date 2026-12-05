@@ -1,0 +1,50 @@
+{
+  "job_id": "job_asset_ep1_04_vid_c9014",
+  "parent_job_id": "job_drama_drama_brw6at6vsqwu_659a4",
+  "drama_id": "drama_brw6at6vsqwu",
+  "asset_id": "asset_ep1_04_vid",
+  "type": "video",
+  "status": "completed",
+  "prompt": "Bao trying to kick high, losing footing, spinning out of control and smashing into the cabbage cart, cabbages rolling towards the camera, Mei shaking her head.",
+  "depends_on": [],
+  "reference_paths": [],
+  "result_path": "./outputs/drama_brw6at6vsqwu/asset_ep1_04_vid.mp4",
+  "r2_url": "https://pub-82a9c3c68d1a421f8e31796087e04132.r2.dev/10000/drama_brw6at6vsqwu/videos/6fa35c54-7d28-4e8d-8702-1b33120f6edf.mp4",
+  "r2_key": "10000/drama_brw6at6vsqwu/videos/6fa35c54-7d28-4e8d-8702-1b33120f6edf.mp4",
+  "asset_metadata": {
+    "asset_id": "6fa35c54-7d28-4e8d-8702-1b33120f6edf",
+    "user_id": "10000",
+    "project_name": "drama_brw6at6vsqwu",
+    "asset_type": "video",
+    "tag": "clip",
+    "filename": "asset_ep1_04_vid.mp4",
+    "created_at": "2025-11-20T02:49:31.164508Z",
+    "updated_at": "2025-11-20T02:49:31.164519Z",
+    "file_size": 7754276,
+    "r2_key": "10000/drama_brw6at6vsqwu/videos/6fa35c54-7d28-4e8d-8702-1b33120f6edf.mp4",
+    "public_url": "https://pub-82a9c3c68d1a421f8e31796087e04132.r2.dev/10000/drama_brw6at6vsqwu/videos/6fa35c54-7d28-4e8d-8702-1b33120f6edf.mp4",
+    "content_type": "video/mp4",
+    "drama_id": "drama_brw6at6vsqwu",
+    "source": "ai_generation",
+    "scene_id": "scene_ep1_04",
+    "episode_id": "ep1",
+    "type": "scene_video_clip",
+    "duration": 15
+  },
+  "metadata": {
+    "node_id": "scene_asset_ep1_scene_ep1_04_asset_ep1_04_vid",
+    "node_type": "scene_asset",
+    "hierarchy_level": 3,
+    "episode_id": "ep1",
+    "scene_id": "scene_ep1_04",
+    "asset_kind": "video",
+    "duration": 15,
+    "depends_on": [
+      "asset_ep1_04_img"
+    ]
+  },
+  "created_at": "2025-11-20T02:44:51.949036",
+  "started_at": "2025-11-20T02:44:51.957496",
+  "completed_at": "2025-11-20T02:49:31.551904",
+  "error": null
+}

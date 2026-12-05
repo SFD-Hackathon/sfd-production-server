@@ -1,0 +1,31 @@
+{
+  "job_id": "job_asset_ep1_03_img_402ed",
+  "parent_job_id": "job_drama_drama_brw6at6vsqwu_ddf58",
+  "drama_id": "drama_brw6at6vsqwu",
+  "asset_id": "asset_ep1_03_img",
+  "type": "image",
+  "status": "running",
+  "prompt": "General Shan, a massive muscular tiger with a facial scar, standing on a dark rocky cliff edge during a storm. He looks out over a distant valley where a beam of light shoots up. Dark, moody, ominous lighting, rain slicking his fur, red armor details.",
+  "depends_on": [],
+  "reference_paths": [],
+  "result_path": null,
+  "r2_url": null,
+  "r2_key": null,
+  "asset_metadata": null,
+  "metadata": {
+    "node_id": "scene_asset_ep1_scene_ep1_03_asset_ep1_03_img",
+    "node_type": "scene_asset",
+    "hierarchy_level": 3,
+    "episode_id": "ep1",
+    "scene_id": "scene_ep1_03",
+    "asset_kind": "image",
+    "duration": null,
+    "depends_on": [
+      "shan"
+    ]
+  },
+  "created_at": "2025-11-20T03:20:26.359580",
+  "started_at": "2025-11-20T03:26:18.141580",
+  "completed_at": null,
+  "error": null
+}

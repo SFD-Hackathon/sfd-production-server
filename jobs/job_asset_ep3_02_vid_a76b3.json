@@ -1,0 +1,31 @@
+{
+  "job_id": "job_asset_ep3_02_vid_a76b3",
+  "parent_job_id": "job_drama_drama_brw6at6vsqwu_ddf58",
+  "drama_id": "drama_brw6at6vsqwu",
+  "asset_id": "asset_ep3_02_vid",
+  "type": "video",
+  "status": "running",
+  "prompt": "Shan lunges with a heavy sword strike. Bao trips over his own feet and accidentally rolls perfectly under the blade. As he stands up, his hip checks Shan, sending the tiger stumbling backward.",
+  "depends_on": [],
+  "reference_paths": [],
+  "result_path": null,
+  "r2_url": null,
+  "r2_key": null,
+  "asset_metadata": null,
+  "metadata": {
+    "node_id": "scene_asset_ep3_scene_ep3_02_asset_ep3_02_vid",
+    "node_type": "scene_asset",
+    "hierarchy_level": 3,
+    "episode_id": "ep3",
+    "scene_id": "scene_ep3_02",
+    "asset_kind": "video",
+    "duration": 12,
+    "depends_on": [
+      "asset_ep3_02_img"
+    ]
+  },
+  "created_at": "2025-11-20T03:20:26.362315",
+  "started_at": "2025-11-20T03:20:26.367025",
+  "completed_at": null,
+  "error": null
+}

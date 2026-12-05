@@ -1,0 +1,25 @@
+{
+  "job_id": "job_ep2_d489f",
+  "parent_job_id": "job_drama_drama_brw6at6vsqwu_9cff7",
+  "drama_id": "drama_brw6at6vsqwu",
+  "asset_id": "ep2",
+  "type": "episode",
+  "status": "running",
+  "prompt": "Under Master Lin's guidance, Bao struggles with traditional forms. However, Lin realizes that Bao's clumsiness is actually a unique form of momentum control. They pivot the training to focus on rolling and deflection rather than striking. General Shan arrives at the village gates, demanding the scroll and defeating the village guards effortlessly.",
+  "depends_on": [],
+  "reference_paths": [],
+  "result_path": null,
+  "r2_url": null,
+  "r2_key": null,
+  "asset_metadata": null,
+  "metadata": {
+    "node_id": "ep_ep2",
+    "node_type": "episode",
+    "hierarchy_level": 1,
+    "title": "Embracing the Roll"
+  },
+  "created_at": "2025-11-20T02:34:37.535600",
+  "started_at": "2025-11-20T02:34:37.536689",
+  "completed_at": null,
+  "error": null
+}

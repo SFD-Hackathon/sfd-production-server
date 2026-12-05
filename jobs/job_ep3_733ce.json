@@ -1,0 +1,25 @@
+{
+  "job_id": "job_ep3_733ce",
+  "parent_job_id": "job_drama_drama_brw6at6vsqwu_9cff7",
+  "drama_id": "drama_brw6at6vsqwu",
+  "asset_id": "ep3",
+  "type": "episode",
+  "status": "completed",
+  "prompt": "The final confrontation. Shan corners Bao and Master Lin. Lin is injured, leaving Bao to fight alone. Initially terrified, Bao remembers his training. He uses his round shape and 'clumsy' movements to bounce off attacks, confusing the rigid Shan. In a final maneuver, Bao accidentally-on-purpose belly-bounces Shan into the village river, washing the warlord away and saving the valley.",
+  "depends_on": [],
+  "reference_paths": [],
+  "result_path": null,
+  "r2_url": null,
+  "r2_key": null,
+  "asset_metadata": null,
+  "metadata": {
+    "node_id": "ep_ep3",
+    "node_type": "episode",
+    "hierarchy_level": 1,
+    "title": "The Belly of the Beast"
+  },
+  "created_at": "2025-11-20T02:34:37.535716",
+  "started_at": "2025-11-20T02:34:37.536768",
+  "completed_at": "2025-11-20T02:34:37.545663",
+  "error": null
+}

@@ -1,0 +1,43 @@
+{
+  "job_id": "job_scene_ep2_03_077b0",
+  "parent_job_id": "job_drama_drama_brw6at6vsqwu_659a4",
+  "drama_id": "drama_brw6at6vsqwu",
+  "asset_id": "scene_ep2_03",
+  "type": "image",
+  "status": "completed",
+  "prompt": "The village alarm bells ring. General Shan, the massive tiger warlord, kicks open the main village gates. The wooden doors shatter into splinters. The villagers flee in terror as Shan steps through the dust.",
+  "depends_on": [],
+  "reference_paths": [],
+  "result_path": "./outputs/drama_brw6at6vsqwu/scenes/scene_ep2_03.png",
+  "r2_url": "https://pub-82a9c3c68d1a421f8e31796087e04132.r2.dev/10000/drama_brw6at6vsqwu/images/e44b3b19-ca70-4a06-bf20-5485c2e0431c.png",
+  "r2_key": "10000/drama_brw6at6vsqwu/images/e44b3b19-ca70-4a06-bf20-5485c2e0431c.png",
+  "asset_metadata": {
+    "asset_id": "e44b3b19-ca70-4a06-bf20-5485c2e0431c",
+    "user_id": "10000",
+    "project_name": "drama_brw6at6vsqwu",
+    "asset_type": "image",
+    "tag": "storyboard",
+    "filename": "scene_ep2_03.png",
+    "created_at": "2025-11-20T02:56:32.297830Z",
+    "updated_at": "2025-11-20T02:56:32.297846Z",
+    "file_size": 1973523,
+    "r2_key": "10000/drama_brw6at6vsqwu/images/e44b3b19-ca70-4a06-bf20-5485c2e0431c.png",
+    "public_url": "https://pub-82a9c3c68d1a421f8e31796087e04132.r2.dev/10000/drama_brw6at6vsqwu/images/e44b3b19-ca70-4a06-bf20-5485c2e0431c.png",
+    "content_type": "image/png",
+    "drama_id": "drama_brw6at6vsqwu",
+    "source": "ai_generation",
+    "scene_id": "scene_ep2_03",
+    "episode_id": "ep2",
+    "type": "scene_storyboard"
+  },
+  "metadata": {
+    "node_id": "scene_ep2_scene_ep2_03",
+    "node_type": "scene",
+    "hierarchy_level": 2,
+    "episode_id": "ep2"
+  },
+  "created_at": "2025-11-20T02:44:51.945040",
+  "started_at": "2025-11-20T02:56:17.891758",
+  "completed_at": "2025-11-20T02:56:32.663190",
+  "error": null
+}

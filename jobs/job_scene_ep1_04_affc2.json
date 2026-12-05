@@ -1,0 +1,25 @@
+{
+  "job_id": "job_scene_ep1_04_affc2",
+  "parent_job_id": "job_drama_drama_brw6at6vsqwu_659a4",
+  "drama_id": "drama_brw6at6vsqwu",
+  "asset_id": "scene_ep1_04",
+  "type": "image",
+  "status": "running",
+  "prompt": "Back in the village square, Bao tries to demonstrate his readiness to Mei and Master Lin. He attempts a kung fu stance he saw in a book. He loses his balance, spins wildly, and crashes into a cart full of cabbages, sending vegetables flying everywhere while Mei facepalms.",
+  "depends_on": [],
+  "reference_paths": [],
+  "result_path": null,
+  "r2_url": null,
+  "r2_key": null,
+  "asset_metadata": null,
+  "metadata": {
+    "node_id": "scene_ep1_scene_ep1_04",
+    "node_type": "scene",
+    "hierarchy_level": 2,
+    "episode_id": "ep1"
+  },
+  "created_at": "2025-11-20T02:44:51.944226",
+  "started_at": "2025-11-20T02:56:17.891559",
+  "completed_at": null,
+  "error": null
+}

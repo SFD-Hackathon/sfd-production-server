@@ -1,0 +1,25 @@
+{
+  "job_id": "job_scene_ep2_01_43a44",
+  "parent_job_id": "job_drama_drama_brw6at6vsqwu_ddf58",
+  "drama_id": "drama_brw6at6vsqwu",
+  "asset_id": "scene_ep2_01",
+  "type": "image",
+  "status": "running",
+  "prompt": "The training grounds at dawn. Bao is trying to hold a traditional pose but is wobbling dangerously. Master Lin watches stoically. Bao eventually topples over, not with grace, but with a chaotic spin that knocks over several weapon racks.",
+  "depends_on": [],
+  "reference_paths": [],
+  "result_path": null,
+  "r2_url": null,
+  "r2_key": null,
+  "asset_metadata": null,
+  "metadata": {
+    "node_id": "scene_ep2_scene_ep2_01",
+    "node_type": "scene",
+    "hierarchy_level": 2,
+    "episode_id": "ep2"
+  },
+  "created_at": "2025-11-20T03:20:26.357171",
+  "started_at": "2025-11-20T03:26:34.729897",
+  "completed_at": null,
+  "error": null
+}

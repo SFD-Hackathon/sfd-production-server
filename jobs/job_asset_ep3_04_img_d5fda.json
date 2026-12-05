@@ -1,0 +1,50 @@
+{
+  "job_id": "job_asset_ep3_04_img_d5fda",
+  "parent_job_id": "job_drama_drama_brw6at6vsqwu_ddf58",
+  "drama_id": "drama_brw6at6vsqwu",
+  "asset_id": "asset_ep3_04_img",
+  "type": "image",
+  "status": "completed",
+  "prompt": "Epic impact shot. Bao, mid-air in a belly-flop position, colliding with Shan's chest. Shan's armor is denting. The background is blurred to emphasize the force of the shove toward the rushing river behind them.",
+  "depends_on": [],
+  "reference_paths": [],
+  "result_path": "./outputs/drama_brw6at6vsqwu/scenes/asset_ep3_04_img.png",
+  "r2_url": "https://pub-82a9c3c68d1a421f8e31796087e04132.r2.dev/10000/drama_brw6at6vsqwu/images/366187da-50c0-46c5-8403-47d8ebd0a329.png",
+  "r2_key": "10000/drama_brw6at6vsqwu/images/366187da-50c0-46c5-8403-47d8ebd0a329.png",
+  "asset_metadata": {
+    "asset_id": "366187da-50c0-46c5-8403-47d8ebd0a329",
+    "user_id": "10000",
+    "project_name": "drama_brw6at6vsqwu",
+    "asset_type": "image",
+    "tag": "storyboard",
+    "filename": "asset_ep3_04_img.png",
+    "created_at": "2025-11-20T03:26:34.169623Z",
+    "updated_at": "2025-11-20T03:26:34.169785Z",
+    "file_size": 1577569,
+    "r2_key": "10000/drama_brw6at6vsqwu/images/366187da-50c0-46c5-8403-47d8ebd0a329.png",
+    "public_url": "https://pub-82a9c3c68d1a421f8e31796087e04132.r2.dev/10000/drama_brw6at6vsqwu/images/366187da-50c0-46c5-8403-47d8ebd0a329.png",
+    "content_type": "image/png",
+    "drama_id": "drama_brw6at6vsqwu",
+    "source": "ai_generation",
+    "scene_id": "scene_ep3_04",
+    "episode_id": "ep3",
+    "type": "scene_storyboard"
+  },
+  "metadata": {
+    "node_id": "scene_asset_ep3_scene_ep3_04_asset_ep3_04_img",
+    "node_type": "scene_asset",
+    "hierarchy_level": 3,
+    "episode_id": "ep3",
+    "scene_id": "scene_ep3_04",
+    "asset_kind": "image",
+    "duration": null,
+    "depends_on": [
+      "bao",
+      "shan"
+    ]
+  },
+  "created_at": "2025-11-20T03:20:26.362817",
+  "started_at": "2025-11-20T03:26:18.144152",
+  "completed_at": "2025-11-20T03:26:34.452623",
+  "error": null
+}

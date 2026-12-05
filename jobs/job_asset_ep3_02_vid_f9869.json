@@ -1,0 +1,50 @@
+{
+  "job_id": "job_asset_ep3_02_vid_f9869",
+  "parent_job_id": "job_drama_drama_brw6at6vsqwu_659a4",
+  "drama_id": "drama_brw6at6vsqwu",
+  "asset_id": "asset_ep3_02_vid",
+  "type": "video",
+  "status": "completed",
+  "prompt": "Shan lunges with a heavy sword strike. Bao trips over his own feet and accidentally rolls perfectly under the blade. As he stands up, his hip checks Shan, sending the tiger stumbling backward.",
+  "depends_on": [],
+  "reference_paths": [],
+  "result_path": "./outputs/drama_brw6at6vsqwu/asset_ep3_02_vid.mp4",
+  "r2_url": "https://pub-82a9c3c68d1a421f8e31796087e04132.r2.dev/10000/drama_brw6at6vsqwu/videos/a2f2594b-951e-4ed7-a9dc-d85d56b92805.mp4",
+  "r2_key": "10000/drama_brw6at6vsqwu/videos/a2f2594b-951e-4ed7-a9dc-d85d56b92805.mp4",
+  "asset_metadata": {
+    "asset_id": "a2f2594b-951e-4ed7-a9dc-d85d56b92805",
+    "user_id": "10000",
+    "project_name": "drama_brw6at6vsqwu",
+    "asset_type": "video",
+    "tag": "clip",
+    "filename": "asset_ep3_02_vid.mp4",
+    "created_at": "2025-11-20T02:50:12.059657Z",
+    "updated_at": "2025-11-20T02:50:12.059671Z",
+    "file_size": 7278364,
+    "r2_key": "10000/drama_brw6at6vsqwu/videos/a2f2594b-951e-4ed7-a9dc-d85d56b92805.mp4",
+    "public_url": "https://pub-82a9c3c68d1a421f8e31796087e04132.r2.dev/10000/drama_brw6at6vsqwu/videos/a2f2594b-951e-4ed7-a9dc-d85d56b92805.mp4",
+    "content_type": "video/mp4",
+    "drama_id": "drama_brw6at6vsqwu",
+    "source": "ai_generation",
+    "scene_id": "scene_ep3_02",
+    "episode_id": "ep3",
+    "type": "scene_video_clip",
+    "duration": 12
+  },
+  "metadata": {
+    "node_id": "scene_asset_ep3_scene_ep3_02_asset_ep3_02_vid",
+    "node_type": "scene_asset",
+    "hierarchy_level": 3,
+    "episode_id": "ep3",
+    "scene_id": "scene_ep3_02",
+    "asset_kind": "video",
+    "duration": 12,
+    "depends_on": [
+      "asset_ep3_02_img"
+    ]
+  },
+  "created_at": "2025-11-20T02:44:51.952377",
+  "started_at": "2025-11-20T02:44:51.961360",
+  "completed_at": "2025-11-20T02:50:12.410031",
+  "error": null
+}

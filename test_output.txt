@@ -1,0 +1,13 @@
+🐶 Creating Corgiberg drama...
+Create Status: 202
+Job ID: job_7lt9m6kvhit4
+⏳ Waiting for generation...
+Status: processing
+Status: processing
+Status: processing
+Traceback (most recent call last):
+  File "/Users/long/Documents/Github/sfd-production-server/test_corgi.py", line 73, in <module>
+    test_corgi_drama()
+  File "/Users/long/Documents/Github/sfd-production-server/test_corgi.py", line 54, in test_corgi_drama
+    time.sleep(5)
+KeyboardInterrupt

@@ -1,0 +1,27 @@
+{
+  "job_id": "job_master_crane_portrait_front_halfbody_25f12",
+  "parent_job_id": "job_drama_drama_brw6at6vsqwu_ddf58",
+  "drama_id": "drama_brw6at6vsqwu",
+  "asset_id": "master_crane_portrait_front_halfbody",
+  "type": "image",
+  "status": "running",
+  "prompt": "An elderly, wise, and incredibly patient crane who serves as the village guardian. She sees potential in Bao where others only see disaster.. Gender: female. Show from waist up, facing forward, clear facial features, expressive eyes.",
+  "depends_on": [],
+  "reference_paths": [],
+  "result_path": null,
+  "r2_url": null,
+  "r2_key": null,
+  "asset_metadata": null,
+  "metadata": {
+    "node_id": "char_asset_master_crane_master_crane_portrait_front_halfbody",
+    "node_type": "character_asset",
+    "hierarchy_level": 2,
+    "character_id": "master_crane",
+    "asset_kind": "image",
+    "depends_on": []
+  },
+  "created_at": "2025-11-20T03:20:26.355578",
+  "started_at": "2025-11-20T03:20:26.364198",
+  "completed_at": null,
+  "error": null
+}

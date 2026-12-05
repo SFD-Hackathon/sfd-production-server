@@ -1,0 +1,26 @@
+{
+  "job_id": "job_bao_99adb",
+  "parent_job_id": "job_drama_drama_brw6at6vsqwu_9cff7",
+  "drama_id": "drama_brw6at6vsqwu",
+  "asset_id": "bao",
+  "type": "image",
+  "status": "running",
+  "prompt": "A rotund and perpetually clumsy panda who dreams of being graceful but usually trips over his own feet. He has a heart of gold and immense determination hidden beneath his bumbling exterior.",
+  "depends_on": [],
+  "reference_paths": [],
+  "result_path": null,
+  "r2_url": null,
+  "r2_key": null,
+  "asset_metadata": null,
+  "metadata": {
+    "node_id": "char_bao",
+    "node_type": "character",
+    "hierarchy_level": 1,
+    "name": "Bao",
+    "gender": "male"
+  },
+  "created_at": "2025-11-20T02:34:37.532987",
+  "started_at": "2025-11-20T02:34:49.795839",
+  "completed_at": null,
+  "error": null
+}

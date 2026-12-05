@@ -1,0 +1,26 @@
+{
+  "job_id": "job_master_crane_5108a",
+  "parent_job_id": "job_drama_drama_brw6at6vsqwu_9cff7",
+  "drama_id": "drama_brw6at6vsqwu",
+  "asset_id": "master_crane",
+  "type": "image",
+  "status": "running",
+  "prompt": "An elderly, wise, and incredibly patient crane who serves as the village guardian. She sees potential in Bao where others only see disaster.",
+  "depends_on": [],
+  "reference_paths": [],
+  "result_path": null,
+  "r2_url": null,
+  "r2_key": null,
+  "asset_metadata": null,
+  "metadata": {
+    "node_id": "char_master_crane",
+    "node_type": "character",
+    "hierarchy_level": 1,
+    "name": "Master Lin",
+    "gender": "female"
+  },
+  "created_at": "2025-11-20T02:34:37.535145",
+  "started_at": "2025-11-20T02:34:49.795909",
+  "completed_at": null,
+  "error": null
+}

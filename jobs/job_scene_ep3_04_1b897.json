@@ -1,0 +1,25 @@
+{
+  "job_id": "job_scene_ep3_04_1b897",
+  "parent_job_id": "job_drama_drama_brw6at6vsqwu_659a4",
+  "drama_id": "drama_brw6at6vsqwu",
+  "asset_id": "scene_ep3_04",
+  "type": "image",
+  "status": "running",
+  "prompt": "The final maneuver. Bao delivers the ultimate 'accident': a massive belly bounce that sends Shan flying into the river.",
+  "depends_on": [],
+  "reference_paths": [],
+  "result_path": null,
+  "r2_url": null,
+  "r2_key": null,
+  "asset_metadata": null,
+  "metadata": {
+    "node_id": "scene_ep3_scene_ep3_04",
+    "node_type": "scene",
+    "hierarchy_level": 2,
+    "episode_id": "ep3"
+  },
+  "created_at": "2025-11-20T02:44:51.946426",
+  "started_at": "2025-11-20T02:56:17.892452",
+  "completed_at": null,
+  "error": null
+}

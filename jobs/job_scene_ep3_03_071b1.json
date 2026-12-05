@@ -1,0 +1,43 @@
+{
+  "job_id": "job_scene_ep3_03_071b1",
+  "parent_job_id": "job_drama_drama_brw6at6vsqwu_659a4",
+  "drama_id": "drama_brw6at6vsqwu",
+  "asset_id": "scene_ep3_03",
+  "type": "image",
+  "status": "completed",
+  "prompt": "Bao realizes his advantage. He begins ricocheting off the bamboo environment like a pinball, disorienting the rigid General Shan.",
+  "depends_on": [],
+  "reference_paths": [],
+  "result_path": "./outputs/drama_brw6at6vsqwu/scenes/scene_ep3_03.png",
+  "r2_url": "https://pub-82a9c3c68d1a421f8e31796087e04132.r2.dev/10000/drama_brw6at6vsqwu/images/0aed6b8e-54d1-4e9a-9a90-c99e68ecafe9.png",
+  "r2_key": "10000/drama_brw6at6vsqwu/images/0aed6b8e-54d1-4e9a-9a90-c99e68ecafe9.png",
+  "asset_metadata": {
+    "asset_id": "0aed6b8e-54d1-4e9a-9a90-c99e68ecafe9",
+    "user_id": "10000",
+    "project_name": "drama_brw6at6vsqwu",
+    "asset_type": "image",
+    "tag": "storyboard",
+    "filename": "scene_ep3_03.png",
+    "created_at": "2025-11-20T02:57:31.329419Z",
+    "updated_at": "2025-11-20T02:57:31.329438Z",
+    "file_size": 1826511,
+    "r2_key": "10000/drama_brw6at6vsqwu/images/0aed6b8e-54d1-4e9a-9a90-c99e68ecafe9.png",
+    "public_url": "https://pub-82a9c3c68d1a421f8e31796087e04132.r2.dev/10000/drama_brw6at6vsqwu/images/0aed6b8e-54d1-4e9a-9a90-c99e68ecafe9.png",
+    "content_type": "image/png",
+    "drama_id": "drama_brw6at6vsqwu",
+    "source": "ai_generation",
+    "scene_id": "scene_ep3_03",
+    "episode_id": "ep3",
+    "type": "scene_storyboard"
+  },
+  "metadata": {
+    "node_id": "scene_ep3_scene_ep3_03",
+    "node_type": "scene",
+    "hierarchy_level": 2,
+    "episode_id": "ep3"
+  },
+  "created_at": "2025-11-20T02:44:51.946141",
+  "started_at": "2025-11-20T02:56:17.892216",
+  "completed_at": "2025-11-20T02:57:31.720296",
+  "error": null
+}

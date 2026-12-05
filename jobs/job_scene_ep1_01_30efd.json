@@ -1,0 +1,43 @@
+{
+  "job_id": "job_scene_ep1_01_30efd",
+  "parent_job_id": "job_drama_drama_brw6at6vsqwu_ddf58",
+  "drama_id": "drama_brw6at6vsqwu",
+  "asset_id": "scene_ep1_01",
+  "type": "image",
+  "status": "completed",
+  "prompt": "Bao is in a lush bamboo forest, eyes wide with wonder as he chases a glowing blue butterfly. He doesn't notice the edge of a steep ravine approaching. He trips over a root, tumbles comically down the slope, bouncing off rocks and sliding through mud until he crashes through the rotting wooden roof of a buried structure.",
+  "depends_on": [],
+  "reference_paths": [],
+  "result_path": "./outputs/drama_brw6at6vsqwu/scenes/scene_ep1_01.png",
+  "r2_url": "https://pub-82a9c3c68d1a421f8e31796087e04132.r2.dev/10000/drama_brw6at6vsqwu/images/7009bd83-cbd6-42ec-b6b7-72007eb6f276.png",
+  "r2_key": "10000/drama_brw6at6vsqwu/images/7009bd83-cbd6-42ec-b6b7-72007eb6f276.png",
+  "asset_metadata": {
+    "asset_id": "7009bd83-cbd6-42ec-b6b7-72007eb6f276",
+    "user_id": "10000",
+    "project_name": "drama_brw6at6vsqwu",
+    "asset_type": "image",
+    "tag": "storyboard",
+    "filename": "scene_ep1_01.png",
+    "created_at": "2025-11-20T03:26:46.105791Z",
+    "updated_at": "2025-11-20T03:26:46.105801Z",
+    "file_size": 1758780,
+    "r2_key": "10000/drama_brw6at6vsqwu/images/7009bd83-cbd6-42ec-b6b7-72007eb6f276.png",
+    "public_url": "https://pub-82a9c3c68d1a421f8e31796087e04132.r2.dev/10000/drama_brw6at6vsqwu/images/7009bd83-cbd6-42ec-b6b7-72007eb6f276.png",
+    "content_type": "image/png",
+    "drama_id": "drama_brw6at6vsqwu",
+    "source": "ai_generation",
+    "scene_id": "scene_ep1_01",
+    "episode_id": "ep1",
+    "type": "scene_storyboard"
+  },
+  "metadata": {
+    "node_id": "scene_ep1_scene_ep1_01",
+    "node_type": "scene",
+    "hierarchy_level": 2,
+    "episode_id": "ep1"
+  },
+  "created_at": "2025-11-20T03:20:26.356156",
+  "started_at": "2025-11-20T03:26:34.729350",
+  "completed_at": "2025-11-20T03:26:46.498657",
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "job_id": "job_scene_ep1_03_d806a",
+  "parent_job_id": "job_drama_drama_brw6at6vsqwu_ddf58",
+  "drama_id": "drama_brw6at6vsqwu",
+  "asset_id": "scene_ep1_03",
+  "type": "image",
+  "status": "running",
+  "prompt": "Miles away, atop a jagged, stormy peak, General Shan stands on a precipice. His scouts, small energetic monkeys, point frantically towards the valley where a beam of golden light pierces the clouds. Shan growls, his scar visible in the lightning flashes, realizing the scroll has been found.",
+  "depends_on": [],
+  "reference_paths": [],
+  "result_path": null,
+  "r2_url": null,
+  "r2_key": null,
+  "asset_metadata": null,
+  "metadata": {
+    "node_id": "scene_ep1_scene_ep1_03",
+    "node_type": "scene",
+    "hierarchy_level": 2,
+    "episode_id": "ep1"
+  },
+  "created_at": "2025-11-20T03:20:26.356836",
+  "started_at": "2025-11-20T03:26:34.729618",
+  "completed_at": null,
+  "error": null
+}

@@ -1,0 +1,27 @@
+{
+  "job_id": "job_mei_portrait_front_halfbody_6312b",
+  "parent_job_id": "job_drama_drama_brw6at6vsqwu_9cff7",
+  "drama_id": "drama_brw6at6vsqwu",
+  "asset_id": "mei_portrait_front_halfbody",
+  "type": "image",
+  "status": "running",
+  "prompt": "A quick-witted red panda and Bao's best friend. She is pragmatic and skeptical but fiercely loyal, often translating Master Lin's riddles for Bao.. Gender: female. Show from waist up, facing forward, clear facial features, expressive eyes.",
+  "depends_on": [],
+  "reference_paths": [],
+  "result_path": null,
+  "r2_url": null,
+  "r2_key": null,
+  "asset_metadata": null,
+  "metadata": {
+    "node_id": "char_asset_mei_mei_portrait_front_halfbody",
+    "node_type": "character_asset",
+    "hierarchy_level": 2,
+    "character_id": "mei",
+    "asset_kind": "image",
+    "depends_on": []
+  },
+  "created_at": "2025-11-20T02:34:37.536188",
+  "started_at": "2025-11-20T02:34:37.537521",
+  "completed_at": null,
+  "error": null
+}

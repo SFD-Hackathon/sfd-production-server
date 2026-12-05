@@ -1,0 +1,50 @@
+{
+  "job_id": "job_asset_ep3_03_img_240fa",
+  "parent_job_id": "job_drama_drama_brw6at6vsqwu_ddf58",
+  "drama_id": "drama_brw6at6vsqwu",
+  "asset_id": "asset_ep3_03_img",
+  "type": "image",
+  "status": "completed",
+  "prompt": "Wide shot of the bamboo grove. Bao is a motion-blurred sphere, bouncing between three large bamboo stalks. Shan stands in the center, looking dizzy, swinging his weapon wildly at the air. Dynamic action lines.",
+  "depends_on": [],
+  "reference_paths": [],
+  "result_path": "./outputs/drama_brw6at6vsqwu/scenes/asset_ep3_03_img.png",
+  "r2_url": "https://pub-82a9c3c68d1a421f8e31796087e04132.r2.dev/10000/drama_brw6at6vsqwu/images/c3942878-a2b7-412b-8ab0-e47b16c1d7c4.png",
+  "r2_key": "10000/drama_brw6at6vsqwu/images/c3942878-a2b7-412b-8ab0-e47b16c1d7c4.png",
+  "asset_metadata": {
+    "asset_id": "c3942878-a2b7-412b-8ab0-e47b16c1d7c4",
+    "user_id": "10000",
+    "project_name": "drama_brw6at6vsqwu",
+    "asset_type": "image",
+    "tag": "storyboard",
+    "filename": "asset_ep3_03_img.png",
+    "created_at": "2025-11-20T03:26:29.006452Z",
+    "updated_at": "2025-11-20T03:26:29.006469Z",
+    "file_size": 1951098,
+    "r2_key": "10000/drama_brw6at6vsqwu/images/c3942878-a2b7-412b-8ab0-e47b16c1d7c4.png",
+    "public_url": "https://pub-82a9c3c68d1a421f8e31796087e04132.r2.dev/10000/drama_brw6at6vsqwu/images/c3942878-a2b7-412b-8ab0-e47b16c1d7c4.png",
+    "content_type": "image/png",
+    "drama_id": "drama_brw6at6vsqwu",
+    "source": "ai_generation",
+    "scene_id": "scene_ep3_03",
+    "episode_id": "ep3",
+    "type": "scene_storyboard"
+  },
+  "metadata": {
+    "node_id": "scene_asset_ep3_scene_ep3_03_asset_ep3_03_img",
+    "node_type": "scene_asset",
+    "hierarchy_level": 3,
+    "episode_id": "ep3",
+    "scene_id": "scene_ep3_03",
+    "asset_kind": "image",
+    "duration": null,
+    "depends_on": [
+      "bao",
+      "shan"
+    ]
+  },
+  "created_at": "2025-11-20T03:20:26.362486",
+  "started_at": "2025-11-20T03:26:18.143764",
+  "completed_at": "2025-11-20T03:26:29.307063",
+  "error": null
+}

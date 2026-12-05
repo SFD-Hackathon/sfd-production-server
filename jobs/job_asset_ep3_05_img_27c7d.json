@@ -1,0 +1,51 @@
+{
+  "job_id": "job_asset_ep3_05_img_27c7d",
+  "parent_job_id": "job_drama_drama_brw6at6vsqwu_659a4",
+  "drama_id": "drama_brw6at6vsqwu",
+  "asset_id": "asset_ep3_05_img",
+  "type": "image",
+  "status": "completed",
+  "prompt": "Golden hour lighting. Bao sits on the ground, panting but smiling, rubbing his head. Mei (red panda) is mid-air tackling him with a hug. Master Lin stands in the background, leaning on a staff, nodding with pride.",
+  "depends_on": [],
+  "reference_paths": [],
+  "result_path": "./outputs/drama_brw6at6vsqwu/scenes/asset_ep3_05_img.png",
+  "r2_url": "https://pub-82a9c3c68d1a421f8e31796087e04132.r2.dev/10000/drama_brw6at6vsqwu/images/ef7625cb-20a4-4495-8b61-de87cee59f09.png",
+  "r2_key": "10000/drama_brw6at6vsqwu/images/ef7625cb-20a4-4495-8b61-de87cee59f09.png",
+  "asset_metadata": {
+    "asset_id": "ef7625cb-20a4-4495-8b61-de87cee59f09",
+    "user_id": "10000",
+    "project_name": "drama_brw6at6vsqwu",
+    "asset_type": "image",
+    "tag": "storyboard",
+    "filename": "asset_ep3_05_img.png",
+    "created_at": "2025-11-20T02:55:15.466014Z",
+    "updated_at": "2025-11-20T02:55:15.466017Z",
+    "file_size": 1585940,
+    "r2_key": "10000/drama_brw6at6vsqwu/images/ef7625cb-20a4-4495-8b61-de87cee59f09.png",
+    "public_url": "https://pub-82a9c3c68d1a421f8e31796087e04132.r2.dev/10000/drama_brw6at6vsqwu/images/ef7625cb-20a4-4495-8b61-de87cee59f09.png",
+    "content_type": "image/png",
+    "drama_id": "drama_brw6at6vsqwu",
+    "source": "ai_generation",
+    "scene_id": "scene_ep3_05",
+    "episode_id": "ep3",
+    "type": "scene_storyboard"
+  },
+  "metadata": {
+    "node_id": "scene_asset_ep3_scene_ep3_05_asset_ep3_05_img",
+    "node_type": "scene_asset",
+    "hierarchy_level": 3,
+    "episode_id": "ep3",
+    "scene_id": "scene_ep3_05",
+    "asset_kind": "image",
+    "duration": null,
+    "depends_on": [
+      "bao",
+      "mei",
+      "master_crane"
+    ]
+  },
+  "created_at": "2025-11-20T02:44:51.953756",
+  "started_at": "2025-11-20T02:55:02.721636",
+  "completed_at": "2025-11-20T02:55:15.696320",
+  "error": null
+}

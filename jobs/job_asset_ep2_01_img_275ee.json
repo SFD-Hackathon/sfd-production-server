@@ -1,0 +1,32 @@
+{
+  "job_id": "job_asset_ep2_01_img_275ee",
+  "parent_job_id": "job_drama_drama_brw6at6vsqwu_659a4",
+  "drama_id": "drama_brw6at6vsqwu",
+  "asset_id": "asset_ep2_01_img",
+  "type": "image",
+  "status": "running",
+  "prompt": "Wide cinematic shot of a misty mountaintop training ground. Bao, a round panda, is sweating profusely while attempting a crane kick, looking extremely unbalanced. In the background, Master Lin, an elegant crane, stands on one leg with perfect stillness. The lighting is soft morning golden hour, highlighting the contrast between chaos and calm.",
+  "depends_on": [],
+  "reference_paths": [],
+  "result_path": null,
+  "r2_url": null,
+  "r2_key": null,
+  "asset_metadata": null,
+  "metadata": {
+    "node_id": "scene_asset_ep2_scene_ep2_01_asset_ep2_01_img",
+    "node_type": "scene_asset",
+    "hierarchy_level": 3,
+    "episode_id": "ep2",
+    "scene_id": "scene_ep2_01",
+    "asset_kind": "image",
+    "duration": null,
+    "depends_on": [
+      "bao",
+      "master_crane"
+    ]
+  },
+  "created_at": "2025-11-20T02:44:51.949210",
+  "started_at": "2025-11-20T02:55:02.719856",
+  "completed_at": null,
+  "error": null
+}

@@ -1,0 +1,50 @@
+{
+  "job_id": "job_asset_ep2_02_img_7077e",
+  "parent_job_id": "job_drama_drama_brw6at6vsqwu_ddf58",
+  "drama_id": "drama_brw6at6vsqwu",
+  "asset_id": "asset_ep2_02_img",
+  "type": "image",
+  "status": "completed",
+  "prompt": "Medium shot, low angle. Bao is curled into a perfect ball, mid-air, blurring slightly to indicate speed. Master Lin is in the foreground, wing extended as if directing the flow of energy. The background is a blur of bamboo forest greens.",
+  "depends_on": [],
+  "reference_paths": [],
+  "result_path": "./outputs/drama_brw6at6vsqwu/scenes/asset_ep2_02_img.png",
+  "r2_url": "https://pub-82a9c3c68d1a421f8e31796087e04132.r2.dev/10000/drama_brw6at6vsqwu/images/21a1c26d-3be5-48de-9f50-241ccdb0300e.png",
+  "r2_key": "10000/drama_brw6at6vsqwu/images/21a1c26d-3be5-48de-9f50-241ccdb0300e.png",
+  "asset_metadata": {
+    "asset_id": "21a1c26d-3be5-48de-9f50-241ccdb0300e",
+    "user_id": "10000",
+    "project_name": "drama_brw6at6vsqwu",
+    "asset_type": "image",
+    "tag": "storyboard",
+    "filename": "asset_ep2_02_img.png",
+    "created_at": "2025-11-20T03:26:31.134482Z",
+    "updated_at": "2025-11-20T03:26:31.134498Z",
+    "file_size": 1658754,
+    "r2_key": "10000/drama_brw6at6vsqwu/images/21a1c26d-3be5-48de-9f50-241ccdb0300e.png",
+    "public_url": "https://pub-82a9c3c68d1a421f8e31796087e04132.r2.dev/10000/drama_brw6at6vsqwu/images/21a1c26d-3be5-48de-9f50-241ccdb0300e.png",
+    "content_type": "image/png",
+    "drama_id": "drama_brw6at6vsqwu",
+    "source": "ai_generation",
+    "scene_id": "scene_ep2_02",
+    "episode_id": "ep2",
+    "type": "scene_storyboard"
+  },
+  "metadata": {
+    "node_id": "scene_asset_ep2_scene_ep2_02_asset_ep2_02_img",
+    "node_type": "scene_asset",
+    "hierarchy_level": 3,
+    "episode_id": "ep2",
+    "scene_id": "scene_ep2_02",
+    "asset_kind": "image",
+    "duration": null,
+    "depends_on": [
+      "bao",
+      "master_crane"
+    ]
+  },
+  "created_at": "2025-11-20T03:20:26.360707",
+  "started_at": "2025-11-20T03:26:18.142208",
+  "completed_at": "2025-11-20T03:26:31.466225",
+  "error": null
+}

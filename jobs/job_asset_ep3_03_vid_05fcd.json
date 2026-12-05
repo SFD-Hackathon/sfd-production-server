@@ -1,0 +1,31 @@
+{
+  "job_id": "job_asset_ep3_03_vid_05fcd",
+  "parent_job_id": "job_drama_drama_brw6at6vsqwu_659a4",
+  "drama_id": "drama_brw6at6vsqwu",
+  "asset_id": "asset_ep3_03_vid",
+  "type": "video",
+  "status": "failed",
+  "prompt": "Tracking shot following Bao as he rolls up a tree trunk, launches himself backward, and bonks Shan on the top of the head before bouncing away. Shan roars in frustration, unable to hit the moving target.",
+  "depends_on": [],
+  "reference_paths": [],
+  "result_path": null,
+  "r2_url": null,
+  "r2_key": null,
+  "asset_metadata": null,
+  "metadata": {
+    "node_id": "scene_asset_ep3_scene_ep3_03_asset_ep3_03_vid",
+    "node_type": "scene_asset",
+    "hierarchy_level": 3,
+    "episode_id": "ep3",
+    "scene_id": "scene_ep3_03",
+    "asset_kind": "video",
+    "duration": 15,
+    "depends_on": [
+      "asset_ep3_03_img"
+    ]
+  },
+  "created_at": "2025-11-20T02:44:51.952871",
+  "started_at": "2025-11-20T02:44:51.961444",
+  "completed_at": "2025-11-20T02:55:02.711922",
+  "error": "Video generation timed out after 600s"
+}

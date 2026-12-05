@@ -44,12 +44,18 @@ class Character:
     main: bool
     url: Optional[str] = None
     _drama_id: strawberry.Private[str] = ""
+    _jobs_cache: strawberry.Private[Optional[List[Any]]] = None  # Cached jobs from drama level
 
     @strawberry.field
     def jobs(self) -> List["Job"]:
-        """Get jobs for this character"""
-        job_storage = get_job_storage()
-        jobs_data = job_storage.list_jobs(drama_id=self._drama_id)
+        """Get jobs for this character (uses cached drama jobs if available)"""
+        # Use cached jobs if available (passed from Drama level)
+        if self._jobs_cache is not None:
+            jobs_data = self._jobs_cache
+        else:
+            # Fallback: fetch jobs if no cache
+            job_storage = get_job_storage()
+            jobs_data = job_storage.list_jobs(drama_id=self._drama_id)
 
         # Filter jobs related to this character
         character_jobs = [
@@ -90,12 +96,18 @@ class Scene:
     videoUrl: Optional[str] = strawberry.field(default=None, name="videoUrl")
     _drama_id: strawberry.Private[str] = ""
     _episode_id: strawberry.Private[str] = ""
+    _jobs_cache: strawberry.Private[Optional[List[Any]]] = None  # Cached jobs from drama level
 
     @strawberry.field
     def jobs(self) -> List["Job"]:
-        """Get jobs for this scene"""
-        job_storage = get_job_storage()
-        jobs_data = job_storage.list_jobs(drama_id=self._drama_id)
+        """Get jobs for this scene (uses cached drama jobs if available)"""
+        # Use cached jobs if available (passed from Drama level)
+        if self._jobs_cache is not None:
+            jobs_data = self._jobs_cache
+        else:
+            # Fallback: fetch jobs if no cache
+            job_storage = get_job_storage()
+            jobs_data = job_storage.list_jobs(drama_id=self._drama_id)
 
         # Filter jobs related to this scene
         scene_jobs = [
@@ -135,12 +147,18 @@ class Episode:
     url: Optional[str] = None
     scenes: List[Scene]
     _drama_id: strawberry.Private[str] = ""
+    _jobs_cache: strawberry.Private[Optional[List[Any]]] = None  # Cached jobs from drama level
 
     @strawberry.field
     def jobs(self) -> List["Job"]:
-        """Get jobs for this episode"""
-        job_storage = get_job_storage()
-        jobs_data = job_storage.list_jobs(drama_id=self._drama_id)
+        """Get jobs for this episode (uses cached drama jobs if available)"""
+        # Use cached jobs if available (passed from Drama level)
+        if self._jobs_cache is not None:
+            jobs_data = self._jobs_cache
+        else:
+            # Fallback: fetch jobs if no cache
+            job_storage = get_job_storage()
+            jobs_data = job_storage.list_jobs(drama_id=self._drama_id)
 
         # Filter jobs related to this episode
         episode_jobs = [
@@ -247,6 +265,10 @@ class Query:
         if not drama_pydantic:
             return None
 
+        # Fetch jobs once for all children to use (performance optimization)
+        job_storage = get_job_storage()
+        jobs_cache = job_storage.list_jobs(drama_id=drama_pydantic.id)
+
         return Drama(
             id=drama_pydantic.id,
             title=drama_pydantic.title,
@@ -263,6 +285,7 @@ class Query:
                     main=char.main,
                     url=char.url,
                     _drama_id=drama_pydantic.id,
+                    _jobs_cache=jobs_cache,  # Pass cached jobs
                 )
                 for char in drama_pydantic.characters
             ],
@@ -273,6 +296,7 @@ class Query:
                     description=ep.description,
                     url=ep.url,
                     _drama_id=drama_pydantic.id,
+                    _jobs_cache=jobs_cache,  # Pass cached jobs
                     scenes=[
                         Scene(
                             id=scene.id,
@@ -281,6 +305,7 @@ class Query:
                             videoUrl=scene.video_url,
                             _drama_id=drama_pydantic.id,
                             _episode_id=ep.id,
+                            _jobs_cache=jobs_cache,  # Pass cached jobs
                         )
                         for scene in ep.scenes
                     ],

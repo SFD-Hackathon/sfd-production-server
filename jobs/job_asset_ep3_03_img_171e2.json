@@ -1,0 +1,32 @@
+{
+  "job_id": "job_asset_ep3_03_img_171e2",
+  "parent_job_id": "job_drama_drama_brw6at6vsqwu_659a4",
+  "drama_id": "drama_brw6at6vsqwu",
+  "asset_id": "asset_ep3_03_img",
+  "type": "image",
+  "status": "running",
+  "prompt": "Wide shot of the bamboo grove. Bao is a motion-blurred sphere, bouncing between three large bamboo stalks. Shan stands in the center, looking dizzy, swinging his weapon wildly at the air. Dynamic action lines.",
+  "depends_on": [],
+  "reference_paths": [],
+  "result_path": null,
+  "r2_url": null,
+  "r2_key": null,
+  "asset_metadata": null,
+  "metadata": {
+    "node_id": "scene_asset_ep3_scene_ep3_03_asset_ep3_03_img",
+    "node_type": "scene_asset",
+    "hierarchy_level": 3,
+    "episode_id": "ep3",
+    "scene_id": "scene_ep3_03",
+    "asset_kind": "image",
+    "duration": null,
+    "depends_on": [
+      "bao",
+      "shan"
+    ]
+  },
+  "created_at": "2025-11-20T02:44:51.952603",
+  "started_at": "2025-11-20T02:55:02.721197",
+  "completed_at": null,
+  "error": null
+}

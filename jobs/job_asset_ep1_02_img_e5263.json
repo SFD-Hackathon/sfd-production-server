@@ -1,0 +1,50 @@
+{
+  "job_id": "job_asset_ep1_02_img_e5263",
+  "parent_job_id": "job_drama_drama_brw6at6vsqwu_ddf58",
+  "drama_id": "drama_brw6at6vsqwu",
+  "asset_id": "asset_ep1_02_img",
+  "type": "image",
+  "status": "completed",
+  "prompt": "Interior of an ancient stone shrine, dusty and atmospheric shafts of light. Bao sits on the floor looking at a glowing golden scroll on a pedestal. In the background, Master Lin, a tall elegant crane, stands silhouetted in the light, watching him. Mystical atmosphere, fantasy adventure style.",
+  "depends_on": [],
+  "reference_paths": [],
+  "result_path": "./outputs/drama_brw6at6vsqwu/scenes/asset_ep1_02_img.png",
+  "r2_url": "https://pub-82a9c3c68d1a421f8e31796087e04132.r2.dev/10000/drama_brw6at6vsqwu/images/f183855e-91f5-41d8-99d5-26db37616072.png",
+  "r2_key": "10000/drama_brw6at6vsqwu/images/f183855e-91f5-41d8-99d5-26db37616072.png",
+  "asset_metadata": {
+    "asset_id": "f183855e-91f5-41d8-99d5-26db37616072",
+    "user_id": "10000",
+    "project_name": "drama_brw6at6vsqwu",
+    "asset_type": "image",
+    "tag": "storyboard",
+    "filename": "asset_ep1_02_img.png",
+    "created_at": "2025-11-20T03:26:29.665048Z",
+    "updated_at": "2025-11-20T03:26:29.665057Z",
+    "file_size": 1772886,
+    "r2_key": "10000/drama_brw6at6vsqwu/images/f183855e-91f5-41d8-99d5-26db37616072.png",
+    "public_url": "https://pub-82a9c3c68d1a421f8e31796087e04132.r2.dev/10000/drama_brw6at6vsqwu/images/f183855e-91f5-41d8-99d5-26db37616072.png",
+    "content_type": "image/png",
+    "drama_id": "drama_brw6at6vsqwu",
+    "source": "ai_generation",
+    "scene_id": "scene_ep1_02",
+    "episode_id": "ep1",
+    "type": "scene_storyboard"
+  },
+  "metadata": {
+    "node_id": "scene_asset_ep1_scene_ep1_02_asset_ep1_02_img",
+    "node_type": "scene_asset",
+    "hierarchy_level": 3,
+    "episode_id": "ep1",
+    "scene_id": "scene_ep1_02",
+    "asset_kind": "image",
+    "duration": null,
+    "depends_on": [
+      "bao",
+      "master_crane"
+    ]
+  },
+  "created_at": "2025-11-20T03:20:26.359222",
+  "started_at": "2025-11-20T03:26:18.141442",
+  "completed_at": "2025-11-20T03:26:30.062600",
+  "error": null
+}

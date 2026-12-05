@@ -1,0 +1,25 @@
+{
+  "job_id": "job_scene_ep3_01_5cfba",
+  "parent_job_id": "job_drama_drama_brw6at6vsqwu_ddf58",
+  "drama_id": "drama_brw6at6vsqwu",
+  "asset_id": "scene_ep3_01",
+  "type": "image",
+  "status": "running",
+  "prompt": "General Shan corners Bao and Master Lin at the edge of the village. Master Lin attempts to intervene but is swiftly overpowered by Shan's brute force, leaving a terrified Bao as the only defense.",
+  "depends_on": [],
+  "reference_paths": [],
+  "result_path": null,
+  "r2_url": null,
+  "r2_key": null,
+  "asset_metadata": null,
+  "metadata": {
+    "node_id": "scene_ep3_scene_ep3_01",
+    "node_type": "scene",
+    "hierarchy_level": 2,
+    "episode_id": "ep3"
+  },
+  "created_at": "2025-11-20T03:20:26.357880",
+  "started_at": "2025-11-20T03:26:34.731012",
+  "completed_at": null,
+  "error": null
+}

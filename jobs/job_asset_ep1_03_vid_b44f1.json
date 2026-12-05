@@ -1,0 +1,31 @@
+{
+  "job_id": "job_asset_ep1_03_vid_b44f1",
+  "parent_job_id": "job_drama_drama_brw6at6vsqwu_659a4",
+  "drama_id": "drama_brw6at6vsqwu",
+  "asset_id": "asset_ep1_03_vid",
+  "type": "video",
+  "status": "running",
+  "prompt": "General Shan narrowing his eyes, rain falling heavily, lightning strikes illuminating his fierce expression, he turns to his scouts and roars a silent command.",
+  "depends_on": [],
+  "reference_paths": [],
+  "result_path": null,
+  "r2_url": null,
+  "r2_key": null,
+  "asset_metadata": null,
+  "metadata": {
+    "node_id": "scene_asset_ep1_scene_ep1_03_asset_ep1_03_vid",
+    "node_type": "scene_asset",
+    "hierarchy_level": 3,
+    "episode_id": "ep1",
+    "scene_id": "scene_ep1_03",
+    "asset_kind": "video",
+    "duration": 10,
+    "depends_on": [
+      "asset_ep1_03_img"
+    ]
+  },
+  "created_at": "2025-11-20T02:44:51.948577",
+  "started_at": "2025-11-20T02:44:51.956491",
+  "completed_at": null,
+  "error": null
+}

@@ -1,0 +1,25 @@
+{
+  "job_id": "job_scene_ep1_02_32f0d",
+  "parent_job_id": "job_drama_drama_brw6at6vsqwu_659a4",
+  "drama_id": "drama_brw6at6vsqwu",
+  "asset_id": "scene_ep1_02",
+  "type": "image",
+  "status": "running",
+  "prompt": "Inside the dusty, sun-shafted ancient shrine, Bao sits dazed in a pile of rubble. In front of him, on a stone pedestal, lies the Scroll of the Iron Leaf, glowing with a soft golden light. He reaches out to touch it, and a pulse of energy ripples outward. Master Lin, the elderly crane, descends gracefully from the hole in the roof, landing silently behind him.",
+  "depends_on": [],
+  "reference_paths": [],
+  "result_path": null,
+  "r2_url": null,
+  "r2_key": null,
+  "asset_metadata": null,
+  "metadata": {
+    "node_id": "scene_ep1_scene_ep1_02",
+    "node_type": "scene",
+    "hierarchy_level": 2,
+    "episode_id": "ep1"
+  },
+  "created_at": "2025-11-20T02:44:51.943670",
+  "started_at": "2025-11-20T02:56:17.891428",
+  "completed_at": null,
+  "error": null
+}

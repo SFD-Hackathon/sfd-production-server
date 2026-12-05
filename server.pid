@@ -1,0 +1,1 @@
+ echo Server started with PID $(cat server.pid) sleep 3 curl -s http://localhost:8000/health

@@ -1,0 +1,32 @@
+{
+  "job_id": "job_asset_ep2_04_img_b8c1d",
+  "parent_job_id": "job_drama_drama_brw6at6vsqwu_ddf58",
+  "drama_id": "drama_brw6at6vsqwu",
+  "asset_id": "asset_ep2_04_img",
+  "type": "image",
+  "status": "running",
+  "prompt": "Over-the-shoulder shot from Shan's perspective. Mei, the red panda, stands bravely but small in the foreground, holding a small bamboo staff. In the background, terrified villagers peek from behind huts. Shan's massive shadow engulfs Mei.",
+  "depends_on": [],
+  "reference_paths": [],
+  "result_path": null,
+  "r2_url": null,
+  "r2_key": null,
+  "asset_metadata": null,
+  "metadata": {
+    "node_id": "scene_asset_ep2_scene_ep2_04_asset_ep2_04_img",
+    "node_type": "scene_asset",
+    "hierarchy_level": 3,
+    "episode_id": "ep2",
+    "scene_id": "scene_ep2_04",
+    "asset_kind": "image",
+    "duration": null,
+    "depends_on": [
+      "mei",
+      "shan"
+    ]
+  },
+  "created_at": "2025-11-20T03:20:26.361405",
+  "started_at": "2025-11-20T03:26:18.142679",
+  "completed_at": null,
+  "error": null
+}
